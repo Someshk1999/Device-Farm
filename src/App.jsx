@@ -24,7 +24,7 @@ function App() {
 
         <div className="toolbar-section">
           <div className="toolbar-header">
-            <Icon name="minimize_tree" color="var(--base-bg-color)" height={20} width={20} />
+            <Icon name="deviceFarm_Arrow_icon" height={20} width={20} />
             <Typography fontSize={20} fontWeight="medium">Using the session toolbar, you can:</Typography>
           </div>
 
