@@ -1,9 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
 
-:root {
-  --base-bg-color: #ffffff;
-}
-
 * {
   box-sizing: border-box;
   margin: 0;
@@ -15,9 +11,7 @@ html {
   width: 100%;
   height: 100%;
   overflow: hidden;
-  background-color: #0f0524;
   font-family: 'Poppins', sans-serif;
-
 }
 
 .app-container {
@@ -70,7 +64,6 @@ html {
   color: #DB7221;
 }
 
-/* Main Content */
 .main-content {
   flex: 1;
   display: flex;
@@ -92,7 +85,6 @@ html {
   margin-bottom: 60px;
 }
 
-/* Toolbar Section */
 .toolbar-section {
   display: flex;
   flex-direction: column;
@@ -108,7 +100,6 @@ html {
 
 .toolbar-icon {
   transform: rotate(0deg);
-  /* Adjust if needed */
 }
 
 .toolbar-actions {
