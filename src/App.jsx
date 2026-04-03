@@ -50,12 +50,12 @@ function App() {
               <Typography>Preview screenshots and video</Typography>
             </div>
 
-            <div className="action-card mobile-only">
+            {/* <div className="action-card mobile-only">
               <div className="icon-wrapper">
                 <Icon name="app_actions_icon" height={25} width={25} />
               </div>
               <Typography >App Controls</Typography>
-            </div>
+            </div> */}
           </div>
         </div>
       </main >
